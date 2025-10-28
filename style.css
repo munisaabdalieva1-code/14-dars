@@ -1,0 +1,21 @@
+table{
+   
+    border-collapse: collapse;
+}
+thead{
+    background-color: yellow;
+}
+
+caption {
+    background-color: aqua;
+}
+
+.white {
+    background-color:white;
+}
+.munis{
+    background-color: green ;
+}
+tbody{
+    background-color: red;
+}
